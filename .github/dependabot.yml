@@ -6,7 +6,5 @@ updates:
     schedule:
       interval: weekly
 
-  - package-ecosystem: github-actions
-    directory: /
-    schedule:
-      interval: weekly
+# no github-actions entry: the repo has no workflow files (codeql runs as
+# default setup), so that ecosystem made every weekly dependabot run fail
